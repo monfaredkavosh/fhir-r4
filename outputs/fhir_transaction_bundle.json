@@ -1,0 +1,334 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-gonzalez-session-004",
+  "type": "transaction",
+  "timestamp": "2025-02-20T16:30:00Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:patient-gonzalez-001",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-gonzalez-001",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "usual",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+                  "code": "MR",
+                  "display": "Medical Record Number"
+                }
+              ]
+            },
+            "system": "http://clinic.example.org/client-id",
+            "value": "CLT-7890"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "family": "Gonzalez",
+            "given": ["Maria"]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-03-14"
+      },
+      "request": {
+        "method": "POST",
+        "url": "Patient"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-depression-gonzalez",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-depression-gonzalez",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "F33.1",
+              "display": "Major depressive disorder, recurrent, moderate"
+            }
+          ],
+          "text": "Major depressive disorder, recurrent, moderate"
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-gonzalez-001"
+        },
+        "onsetDateTime": "2024-11-20",
+        "recordedDate": "2025-02-20"
+      },
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:condition-anxiety-gonzalez",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "condition-anxiety-gonzalez",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "F41.1",
+              "display": "Generalized anxiety disorder"
+            }
+          ],
+          "text": "Generalized anxiety disorder"
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-gonzalez-001"
+        },
+        "onsetDateTime": "2024-11-20",
+        "recordedDate": "2025-02-20"
+      },
+      "request": {
+        "method": "POST",
+        "url": "Condition"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:observation-phq9-gonzalez",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "observation-phq9-gonzalez",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "44249-1",
+              "display": "PHQ-9 total score [Reported]"
+            }
+          ],
+          "text": "PHQ-9 Total Score"
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-gonzalez-001"
+        },
+        "effectiveDateTime": "2025-02-20",
+        "valueQuantity": {
+          "value": 16,
+          "unit": "score",
+          "system": "http://unitsofmeasure.org",
+          "code": "{score}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ],
+            "text": "Moderately severe depression"
+          }
+        ]
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:observation-gad7-gonzalez",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "observation-gad7-gonzalez",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "69737-5",
+              "display": "GAD-7 total score [Reported]"
+            }
+          ],
+          "text": "GAD-7 Total Score"
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-gonzalez-001"
+        },
+        "effectiveDateTime": "2025-02-20",
+        "valueQuantity": {
+          "value": 15,
+          "unit": "score",
+          "system": "http://unitsofmeasure.org",
+          "code": "{score}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ],
+            "text": "Severe anxiety"
+          }
+        ]
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:observation-audit-gonzalez",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "observation-audit-gonzalez",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "survey",
+                "display": "Survey"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "72109-2",
+              "display": "AUDIT-C Total score"
+            }
+          ],
+          "text": "AUDIT-C Total Score"
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-gonzalez-001"
+        },
+        "effectiveDateTime": "2025-02-20",
+        "valueQuantity": {
+          "value": 5,
+          "unit": "score",
+          "system": "http://unitsofmeasure.org",
+          "code": "{score}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "A",
+                "display": "Abnormal"
+              }
+            ],
+            "text": "Positive screen — at-risk drinking"
+          }
+        ]
+      },
+      "request": {
+        "method": "POST",
+        "url": "Observation"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:docref-session-gonzalez",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-session-gonzalez",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11488-4",
+              "display": "Consult note"
+            }
+          ],
+          "text": "Therapy session note"
+        },
+        "subject": {
+          "reference": "urn:uuid:patient-gonzalez-001"
+        },
+        "date": "2025-02-20T14:00:00",
+        "description": "Individual therapy session 4. CBT for depression and anxiety. Motivational interviewing for alcohol use. Duration: 50 minutes.",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "session_004_gonzalez.txt",
+              "creation": "2025-02-20"
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "POST",
+        "url": "DocumentReference"
+      }
+    }
+  ]
+}

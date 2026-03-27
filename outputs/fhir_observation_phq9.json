@@ -1,0 +1,54 @@
+{
+  "resourceType": "Observation",
+  "id": "observation-phq9-gonzalez",
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "survey",
+          "display": "Survey"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "44249-1",
+        "display": "PHQ-9 total score [Reported]"
+      }
+    ],
+    "text": "PHQ-9 Total Score"
+  },
+  "subject": {
+    "reference": "Patient/patient-gonzalez-001",
+    "display": "Maria Gonzalez"
+  },
+  "effectiveDateTime": "2025-02-20T14:00:00",
+  "valueQuantity": {
+    "value": 16,
+    "unit": "score",
+    "system": "http://unitsofmeasure.org",
+    "code": "{score}"
+  },
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "H",
+          "display": "High"
+        }
+      ],
+      "text": "Moderately severe depression (PHQ-9 score 15-19)"
+    }
+  ],
+  "note": [
+    {
+      "text": "Administered during session 4. Moderately severe range. Partial response to sertraline 100mg at 6 weeks."
+    }
+  ]
+}

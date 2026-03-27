@@ -1,0 +1,71 @@
+{
+  "resourceType": "Patient",
+  "id": "patient-mh-001",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient"
+    ]
+  },
+  "identifier": [
+    {
+      "use": "usual",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "code": "MR",
+            "display": "Medical Record Number"
+          }
+        ]
+      },
+      "system": "http://hospital.example.org/mrn",
+      "value": "MRN-4401"
+    }
+  ],
+  "active": true,
+  "name": [
+    {
+      "use": "official",
+      "family": "Monfared",
+      "given": ["Kavosh"]
+    }
+  ],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "555-0142",
+      "use": "home"
+    },
+    {
+      "system": "email",
+      "value": "kavosh.m@example.com",
+      "use": "home"
+    }
+  ],
+  "gender": "male",
+  "birthDate": "1988-06-15",
+  "address": [
+    {
+      "use": "home",
+      "line": ["123 Health Ave"],
+      "city": "Portland",
+      "state": "OR",
+      "postalCode": "97201",
+      "country": "US"
+    }
+  ],
+  "communication": [
+    {
+      "language": {
+        "coding": [
+          {
+            "system": "urn:ietf:bcp:47",
+            "code": "en",
+            "display": "English"
+          }
+        ]
+      },
+      "preferred": true
+    }
+  ]
+}

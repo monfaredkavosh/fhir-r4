@@ -1,0 +1,41 @@
+THERAPY SESSION NOTE
+Client: Maria Gonzalez | Client ID: CLT-7890 | DOB: 1992-03-14
+Date: 2025-02-20 | Session #: 4 | Duration: 50 minutes
+Clinician: Dr. Navarro, PsyD
+
+SUBJECTIVE:
+Client is a 32-year-old female presenting for her fourth therapy session. She was referred by her primary care physician for symptoms of major depressive disorder and generalized anxiety disorder following a job loss 3 months ago. She has been on sertraline 100mg daily for 6 weeks with partial response.
+
+Client reports her mood has been "about a 4 out of 10" this week. She describes persistent worry about finances, difficulty sleeping (waking at 3-4 AM with racing thoughts), decreased appetite with 8 lb unintentional weight loss over the past 2 months, and withdrawal from social activities. She previously enjoyed hiking and cooking but reports no motivation for either.
+
+PHQ-9 today: 16 (moderately severe depression)
+GAD-7 today: 15 (severe anxiety)
+
+Client reports a new concern: she has been drinking 2-3 glasses of wine nightly to help with sleep, up from occasional social drinking before the job loss. AUDIT-C score: 5 (positive screen, indicating at-risk drinking).
+
+She denies suicidal ideation, homicidal ideation, and self-harm urges. She reports passive thoughts of "what's the point" approximately 3 times per week, but no desire to act on these thoughts.
+
+OBJECTIVE:
+Appearance: Casually dressed, appears fatigued, mild psychomotor slowing
+Behavior: Cooperative, tearful at times when discussing job loss
+Speech: Normal rate, low volume
+Mood: "Anxious and sad"
+Affect: Constricted, congruent, tearful
+Thought Process: Linear, goal-directed, with ruminative quality
+Thought Content: No SI/HI, no delusions, preoccupied with financial worries
+Insight: Fair — recognizes alcohol use as problematic but minimizes extent
+Judgment: Fair
+
+ASSESSMENT:
+1. Major depressive disorder, recurrent, moderate (F33.1) — partial response to sertraline
+2. Generalized anxiety disorder (F41.1) — severe, primary driver of insomnia
+3. Alcohol use, at-risk pattern — requires monitoring and brief intervention
+
+PLAN:
+1. Continue sertraline 100mg daily; discuss with psychiatrist re: augmentation with bupropion
+2. Motivational interviewing for alcohol use — explored ambivalence today
+3. Sleep hygiene psychoeducation — provided handout, discussed stimulus control
+4. CBT: began cognitive restructuring of catastrophic financial thoughts
+5. Behavioral activation: agreed to one social activity and one hike this week
+6. AUDIT-C to be repeated in 4 weeks
+7. Follow-up in 1 week

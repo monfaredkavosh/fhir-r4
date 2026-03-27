@@ -1,0 +1,107 @@
+{
+  "extraction_metadata": {
+    "source_document": "sample_clinical_note.txt",
+    "extraction_model": "gpt-4o",
+    "extraction_timestamp": "2025-02-20T16:30:00Z",
+    "confidence_scores": {
+      "patient_demographics": 0.98,
+      "diagnoses": 0.94,
+      "assessment_scores": 0.97,
+      "risk_assessment": 0.92,
+      "medications": 0.96
+    }
+  },
+  "patient": {
+    "given_name": "Maria",
+    "family_name": "Gonzalez",
+    "date_of_birth": "1992-03-14",
+    "gender": "female",
+    "client_id": "CLT-7890"
+  },
+  "session": {
+    "date": "2025-02-20",
+    "session_number": 4,
+    "duration_minutes": 50,
+    "clinician": "Dr. Navarro, PsyD",
+    "note_type": "therapy-session-note",
+    "modality": "Individual CBT"
+  },
+  "diagnoses": [
+    {
+      "description": "Major depressive disorder, recurrent, moderate",
+      "icd10_code": "F33.1",
+      "snomed_code": "35489007",
+      "snomed_display": "Depressive disorder",
+      "clinical_status": "active",
+      "verification_status": "confirmed",
+      "onset_date": "2024-11-20",
+      "notes": "Partial response to sertraline 100mg. Triggered by job loss 3 months ago."
+    },
+    {
+      "description": "Generalized anxiety disorder",
+      "icd10_code": "F41.1",
+      "snomed_code": "197480006",
+      "snomed_display": "Anxiety disorder",
+      "clinical_status": "active",
+      "verification_status": "confirmed",
+      "onset_date": "2024-11-20",
+      "notes": "Severe. Primary driver of insomnia. GAD-7 score 15."
+    }
+  ],
+  "assessment_scores": [
+    {
+      "instrument": "PHQ-9",
+      "loinc_code": "44249-1",
+      "loinc_display": "PHQ-9 total score [Reported]",
+      "score": 16,
+      "interpretation": "Moderately severe depression",
+      "date": "2025-02-20"
+    },
+    {
+      "instrument": "GAD-7",
+      "loinc_code": "69737-5",
+      "loinc_display": "GAD-7 total score [Reported]",
+      "score": 15,
+      "interpretation": "Severe anxiety",
+      "date": "2025-02-20"
+    },
+    {
+      "instrument": "AUDIT-C",
+      "loinc_code": "72109-2",
+      "loinc_display": "AUDIT-C Total score",
+      "score": 5,
+      "interpretation": "Positive screen — at-risk drinking",
+      "date": "2025-02-20"
+    }
+  ],
+  "risk_assessment": {
+    "suicidal_ideation": false,
+    "homicidal_ideation": false,
+    "self_harm": false,
+    "passive_death_wishes": true,
+    "passive_death_wish_frequency": "approximately 3 times per week",
+    "risk_level": "low-to-moderate",
+    "protective_factors": [
+      "Engaged in treatment",
+      "No active SI",
+      "Cooperative with safety planning"
+    ]
+  },
+  "medications": [
+    {
+      "name": "sertraline",
+      "dose": "100mg",
+      "frequency": "daily",
+      "route": "oral",
+      "status": "active",
+      "rxnorm_code": "312938",
+      "notes": "Partial response at 6 weeks. Augmentation with bupropion under consideration."
+    }
+  ],
+  "interventions_provided": [
+    "Motivational interviewing for alcohol use",
+    "Sleep hygiene psychoeducation",
+    "CBT cognitive restructuring",
+    "Behavioral activation planning"
+  ]
+}

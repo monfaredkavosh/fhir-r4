@@ -1,0 +1,59 @@
+{
+  "resourceType": "Condition",
+  "id": "condition-depression-gonzalez",
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active",
+        "display": "Active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed",
+        "display": "Confirmed"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "encounter-diagnosis",
+          "display": "Encounter Diagnosis"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10-cm",
+        "code": "F33.1",
+        "display": "Major depressive disorder, recurrent, moderate"
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "code": "35489007",
+        "display": "Depressive disorder"
+      }
+    ],
+    "text": "Major depressive disorder, recurrent, moderate"
+  },
+  "subject": {
+    "reference": "Patient/patient-gonzalez-001",
+    "display": "Maria Gonzalez"
+  },
+  "onsetDateTime": "2024-11-20",
+  "recordedDate": "2025-02-20",
+  "note": [
+    {
+      "text": "Partial response to sertraline 100mg. Triggered by job loss 3 months ago. PHQ-9 score 16 at session 4."
+    }
+  ]
+}
